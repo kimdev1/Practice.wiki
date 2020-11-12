@@ -1,1 +1,1 @@
-thie is footer
+this is footer
